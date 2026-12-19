@@ -1,4 +1,4 @@
-<img width="1040" height="512" alt="rest3" src="https://github.com/user-attachments/assets/a69516ee-8f72-4c68-9213-e444b883febd" /># Ex.05 Complex Problem: Restaurant Website
+ Restaurant Website
 ## Date:05.122026
 
 ## AIM:
@@ -426,14 +426,13 @@ contact.html
 
 
 ## OUTPUT:
-<img width="1037" height="507" alt="rest" src="https://github.com/user-attachments/assets/2a49a168-c232-44d2-ae91-8451252745af" />
-<img width="1037" height="500" alt="rest2" src="https://github.com/user-attachments/assets/71e8209c-a195-458a-a823-98f1696c93f8" />
-<img width="1040" height="512" alt="rest3" src="https://github.com/user-attachments/assets/cd150d52-bb15-45f9-9bb3-be65f7c969f6" />
-
-<img width="1037" height="406" alt="rest4" src="https://github.com/user-attachments/assets/353a2a19-2cd4-499f-84f4-ecf11ff3aa95" />
-
+<img width="1037" height="507" alt="rest" src="https://github.com/user-attachments/assets/acc56e61-87a9-4e15-9dcb-ca74c5471cc3" />
+<img width="1037" height="500" alt="rest2" src="https://github.com/user-attachments/assets/6e6f9e37-6f2a-49a1-819d-39531fab97a8" />
+<img width="1040" height="512" alt="rest3" src="https://github.com/user-attachments/assets/31f38ca2-b9a7-48b8-8b7f-94db728bf9fd" />
+<img width="1037" height="406" alt="rest4" src="https://github.com/user-attachments/assets/99e19c05-d507-490a-b8b9-3637fef3a4b9" />
 
 
 
 ## RESULT:
-The program for designing static Restaurant website using HTML and CSS is completed successfully.
+The program for designing software company website using HTML and CSS is completed successfully.
+
